@@ -1,12 +1,35 @@
-<div align="center" >
-<h1>Hi, I'm Abdelkarim</h1>
-<p>I like programming</p>
+<h1 align="left">Hi, I'm Abdelkarim</h1>
 
-<img src="https://skillicons.dev/icons?i=py,html,css,js" />
+###
 
-## Let's connect!
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdelkarim2dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelkarim-abchi) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdelkarim.xyz) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/karim_xyz_)
+<p align="left">A 17y/o student with passion for programming</p>
+
+###
+
+<h2 align="left">I code with</h2>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />
 </div>
+
+###
+
+<h2 align="left">Let's connect!</h2>
+
+###
+
+<div align="left">
+  <a href="mailto:abdelkarim2dev@gmail.com" target="_blankk"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="gmail logo" /></a>
+  <a href="https://www.linkedin.com/in/abdelkarim-abchi/" target="_blankk"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="linkedin logo" /></a>
+  <a href="https://x.com/karim_xyz_" target="_blankk"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" height="36" alt="x logo" /></a>
+</div>
+
+###
