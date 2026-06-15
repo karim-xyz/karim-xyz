@@ -2,22 +2,22 @@
 
 ###
 
-<p align="left">A 17y/o student with passion for programming</p>
+<p align="left">I'm 18 and I like programming stuff</p>
 
 ###
 
-<h2 align="left">I code with</h2>
+<h2 align="left">I code with: </h2>
 
 ###
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />
+  <img src="https://devicons.railway.com/i/python.svg" width="45" alt="python" />
+  <img src="https://devicons.railway.com/i/flask-light.svg" width="45" alt="flask" />
+  <img src="https://devicons.railway.com/i/mongodb.svg" width="45" />
+  <img src="https://devicons.railway.com/i/javascript.svg" width="45" alt="javascript" />
+  <img src="https://devicons.railway.com/i/html5.svg" width="45" alt="html" />
+  <img src="https://devicons.railway.com/i/css3.svg" width="45" alt="css" />
+  <img src="https://devicons.railway.com/i/mysql.svg" width="45" />
 </div>
 
 ###
